@@ -1,11 +1,11 @@
 
-**Student Information**
-Name: Werkyantfu Tewachew
-ID: 1993/16
-Program: BSc in Software Engineering
-Institution: Kombolcha Institute of Technology, Wollo University
+    A. **Student Information**
+1. Name: Werkyantfu Tewachew
+2. ID: 1993/16
+3. Program: BSc in Software Engineering
+4. Institution: Kombolcha Institute of Technology, Wollo University
 
-**Repository Contents**
+    B. **Repository Contents**
 
 Assignment of Machin Learning.pdf (currently uploaded in the repository) — 
 Written report covering definitions, workflows, advantages/disadvantages,
@@ -13,11 +13,11 @@ comparison, and algorithm selection.
 
 
 
-**Topics Covered**
-Introduction to Clustering
-Centroid-based Clustering (K-means, K-medoids)
-Hierarchical Clustering (Agglomerative, Divisive, Dendrograms)
-Density-based Clustering (DBSCAN, HDBSCAN)
-Summary Comparison
-Selecting an Appropriate Algorithm
-Conclusion
+    C. **Topics Covered**
+1. Introduction to Clustering
+2. Centroid-based Clustering (K-means, K-medoids)
+3. Hierarchical Clustering (Agglomerative, Divisive, Dendrograms)
+4. Density-based Clustering (DBSCAN, HDBSCAN)
+5. Summary Comparison
+6. Selecting an Appropriate Algorithm
+7. Conclusion
